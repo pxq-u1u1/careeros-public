@@ -1,0 +1,6 @@
+{
+  "name": "careeros-public", "version": "1.0.0", "private": true, "type": "module",
+  "description": "A private-by-default application workspace with optional browser-assisted form filling.",
+  "scripts": { "build": "node scripts/build.mjs", "test": "node --test tests/*.test.mjs", "start": "node scripts/serve.mjs" },
+  "engines": { "node": ">=22" }
+}

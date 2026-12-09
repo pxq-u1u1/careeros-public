@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"CareerOS Apply Assistant","version":"1.0.0","description":"Fill supported empty contact fields on a job application page after your explicit review. Never submits applications.","permissions":["activeTab","scripting"],"action":{"default_title":"CareerOS Apply Assistant","default_popup":"popup.html"}}

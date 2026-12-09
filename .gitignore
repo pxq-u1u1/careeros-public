@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.pdf
+*.docx
+*.csv
+*.log
+*.tsbuildinfo
+.DS_Store
+.openai/
