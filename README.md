@@ -1,6 +1,6 @@
 # CareerOS
 
-[Open CareerOS](https://careeros-sand-three.vercel.app/)
+[Open CareerOS](https://careeros-public-alpha.vercel.app/)
 
 The public production site is connected to this repository on Vercel. Updates to `main` are automatically deployed; preview deployments retain Vercel authentication.
 
